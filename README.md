@@ -4,7 +4,7 @@
 
 Archived website reconstruction based on the January 26, 2018 Wayback Machine capture.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/barneysvideoresume.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 ## Project files
 
