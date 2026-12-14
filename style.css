@@ -1,0 +1,75 @@
+html, body {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: #071b52;
+    background-image: url("images/to_use/barney_and_clouds.gif");
+    background-repeat: no-repeat;
+    background-position: center top;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a, a:visited, a:hover, a:active {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.page-layout {
+    width: 1000px;
+    border: 0;
+    border-spacing: 0;
+    padding: 0;
+}
+
+.title-cell {
+    color: #999999;
+    font-size: 1.1rem;
+}
+
+.title-image {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
+
+.view-link {
+    display: inline-block;
+    margin-left: 255px;
+    white-space: nowrap;
+}
+
+.sponsor-cell {
+    vertical-align: top;
+}
+
+.sponsor {
+    margin: 0 0 0 20px;
+    font-size: 1.1rem;
+}
+
+.sponsor img {
+    display: block;
+    width: 200px;
+    height: auto;
+}
+
+@media (max-width: 1000px) {
+    .page-layout {
+        width: 100%;
+    }
+
+    .page-layout td {
+        max-width: 33.333%;
+    }
+
+    .title-cell {
+        padding-right: 12px;
+    }
+
+    .view-link {
+        margin-left: 0;
+    }
+}
